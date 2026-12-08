@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="320" viewBox="0 0 440 320" role="img" aria-labelledby="title description">
-  <title id="title">Yui · 2026-12-07 · 小さなタスクから試して、動いたら少しずつ広げていこうね。</title>
+  <title id="title">Yui · 2026-12-08 · 評価用のデータを先に用意すると、改善の効果が見えやすいよ。</title>
   <desc id="description">Yui's daily message. Her portrait briefly blinks once every eight seconds. Reduced motion shows the still portrait.</desc>
   <defs>
     <clipPath id="avatar-clip"><circle cx="70" cy="90" r="48" /></clipPath>
@@ -27,8 +27,8 @@
   <text x="140" y="92" fill="#87afbf" font-size="10" letter-spacing="1.3">DAILY INSIGHT</text>
   <rect x="20" y="157" width="400" height="141" rx="15" fill="#13283c" stroke="#284b60" />
   <text id="message" fill="#ecf5fa" font-size="22" font-weight="400" xml:space="preserve">
-    <tspan x="40" y="189">小さなタスクから試して、動いたら</tspan>
-    <tspan x="40" y="216">少しずつ広げていこうね。</tspan>
+    <tspan x="40" y="189">評価用のデータを先に用意すると、</tspan>
+    <tspan x="40" y="216">改善の効果が見えやすいよ。</tspan>
   </text>
-  <text id="date" x="140" y="119" fill="#9db7c5" font-size="12">2026-12-07 · JST</text>
+  <text id="date" x="140" y="119" fill="#9db7c5" font-size="12">2026-12-08 · JST</text>
 </svg>
